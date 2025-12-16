@@ -1,0 +1,23 @@
+[project]
+name = "scc-processor"
+version = "0.1.0"
+description = "GCP Security Command Center finding processor with LLM remediation reports"
+requires-python = ">=3.10"
+dependencies = [
+    "google-cloud-pubsub>=2.18.0",
+    "google-cloud-securitycenter>=1.41.0",
+    "google-cloud-storage>=3.7.0",
+    "google-auth>=2.23.0",
+    "openai>=1.0.0",
+    "sqlalchemy>=2.0.0",
+    "aiosqlite>=0.19.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

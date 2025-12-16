@@ -1,0 +1,9 @@
+google-cloud-pubsub>=2.18.0
+google-cloud-securitycenter>=1.41.0
+google-cloud-storage>=3.7.0
+google-auth>=2.23.0
+openai>=1.0.0
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0
+python-dotenv>=1.0.0
+rich>=13.0.0
